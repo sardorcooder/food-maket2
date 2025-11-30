@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Foodie — Menu</title>
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <div class="logo"><i class="fa-solid fa-utensils"></i></div>
+        <div class="brand-text">
+          <div class="title">Foodie</div>
+          <div class="subtitle">media-style menu</div>
+        </div>
+      </div>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#hero">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="darkToggle" class="icon-btn" aria-label="Toggle dark mode">
+          <i class="fa-regular fa-moon"></i>
+        </button>
+        <button class="icon-btn hamburger" id="mobileMenuBtn" aria-label="Open menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-left">
+          <span class="kicker">Yangi — 20% chegirma</span>
+          <h1>Taomlar va lazzatlar — mahalliydan xalqaro</h1>
+          <p class="muted">Figma-uslubidagi media sahifa — katta rasm, video qoplamalar va keng menyu bo‘limlari bilan.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#menu">Menyu ko'rish</a>
+            <a class="btn" href="#categories">Kategoriyalar</a>
+          </div>
+          <div class="top-tags">
+            <span class="chip">Plov</span>
+            <span class="chip">Shashlik</span>
+            <span class="chip">Sushi</span>
+            <span class="chip">Dessert</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="media-grid">
+            <div class="big-img" style="background-image:url('https://images.unsplash.com/photo-1546069901-ba9599a7e63?q=80&w=1400&auto=format&fit=crop')"></div>
+            <div class="side">
+              <div class="small-img" style="background-image:url('https://images.unsplash.com/photo-1543353071-087092ec393f?q=80&w=900&auto=format&fit=crop')"></div>
+              <div class="small-img" style="background-image:url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=900&auto=format&fit=crop')"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES (large) -->
+    <section id="categories" class="categories">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Kategoriyalar</h2>
+          <p class="muted">Katta bloklar bilan tartiblangan — Fast Food, Hot Drinks, Dessert va boshqalar.</p>
+        </div>
+
+        <div class="category-grid">
+          <div class="category-card fade-up" data-cat="fastfood">
+            <div class="cat-icon"><i class="fa-solid fa-burger"></i></div>
+            <h3>Fast Food</h3>
+            <p class="muted">Burger, fries, pizza — tez va mazali.</p>
+            <a href="#menu" class="link-to" data-filter="fastfood">Barchasini ko'rish →</a>
+          </div>
+
+          <div class="category-card fade-up" data-cat="hotdrinks">
+            <div class="cat-icon"><i class="fa-solid fa-mug-hot"></i></div>
+            <h3>Hot Drinks</h3>
+            <p class="muted">Choy, qahva va issiq ichimliklar.</p>
+            <a href="#menu" class="link-to" data-filter="hotdrinks">Barchasini ko'rish →</a>
+          </div>
+
+          <div class="category-card fade-up" data-cat="dessert">
+            <div class="cat-icon"><i class="fa-solid fa-cake-candles"></i></div>
+            <h3>Dessert</h3>
+            <p class="muted">Tortlar, keklar va shirinliklar.</p>
+            <a href="#menu" class="link-to" data-filter="dessert">Barchasini ko'rish →</a>
+          </div>
+
+          <div class="category-card fade-up" data-cat="salads">
+            <div class="cat-icon"><i class="fa-solid fa-leaf"></i></div>
+            <h3>Salads</h3>
+            <p class="muted">Yengil va sog'lom salatlar.</p>
+            <a href="#menu" class="link-to" data-filter="salads">Barchasini ko'rish →</a>
+          </div>
+
+          <div class="category-card fade-up" data-cat="seafood">
+            <div class="cat-icon"><i class="fa-solid fa-fish"></i></div>
+            <h3>Seafood</h3>
+            <p class="muted">Baliq va dengiz mahsulotlari.</p>
+            <a href="#menu" class="link-to" data-filter="seafood">Barchasini ko'rish →</a>
+          </div>
+
+          <div class="category-card fade-up" data-cat="drinks">
+            <div class="cat-icon"><i class="fa-solid fa-wine-glass"></i></div>
+            <h3>Cold Drinks</h3>
+            <p class="muted">Limonad, sog'lom sharbatlar va gazli ichimliklar.</p>
+            <a href="#menu" class="link-to" data-filter="drinks">Barchasini ko'rish →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU (long) -->
+    <section id="menu" class="menu-section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>To'liq menyu</h2>
+          <div class="filters" id="filters">
+            <button class="chip active" data-cat="all">Hammasi</button>
+            <button class="chip" data-cat="fastfood">Fast Food</button>
+            <button class="chip" data-cat="hotdrinks">Hot Drinks</button>
+            <button class="chip" data-cat="dessert">Dessert</button>
+            <button class="chip" data-cat="salads">Salads</button>
+            <button class="chip" data-cat="seafood">Seafood</button>
+            <button class="chip" data-cat="drinks">Cold Drinks</button>
+          </div>
+        </div>
+
+        <div id="menuGrid" class="menu-grid">
+          <!-- JS will inject many items to make page long -->
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="gallery-section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Galereya</h2>
+          <p class="muted">Katta media bloklar va foydalanuvchi rasmlari.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-big" style="background-image:url('https://images.unsplash.com/photo-1546069901-ba9599a7e63?q=80&w=1600&auto=format&fit=crop')"></div>
+          <div class="gallery-small" style="background-image:url('https://images.unsplash.com/photo-1543353071-087092ec393f?q=80&w=1200&auto=format&fit=crop')"></div>
+          <div class="gallery-small" style="background-image:url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop')"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / ORDER -->
+    <section id="contact" class="contact-section">
+      <div class="wrap contact-grid">
+        <div class="card contact-card">
+          <h3>Buyurtma va Aloqa</h3>
+          <p class="muted">Telefon: +998 90 123 45 67</p>
+          <p class="muted">Manzil: Toshkent</p>
+          <a class="btn primary" href="tel:+998901234567"><i class="fa-solid fa-phone"></i> Qo'ng'iroq qilish</a>
+        </div>
+        <div class="card subscribe-card">
+          <h3>Yangiliklar</h3>
+          <p class="muted">Email orqali yangiliklar va chegirmalar.</p>
+          <input id="email" placeholder="Emailingiz" />
+          <button id="subscribe" class="btn">Obuna bo'lish</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-left">© 2025 Foodie</div>
+      <div class="foot-right muted">Design: Figma-like prototype • Dark mode & animations</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
